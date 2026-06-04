@@ -1,0 +1,6 @@
+dist/
+public-dist/
+.DS_Store
+node_modules/
+vendor/three.min.js
+*.log

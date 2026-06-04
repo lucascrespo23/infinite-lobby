@@ -1,0 +1,13 @@
+{
+  "name": "the-infinite-lobby",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build-vercel.mjs",
+    "dev": "node serve.mjs"
+  },
+  "dependencies": {
+    "three": "0.128.0"
+  }
+}

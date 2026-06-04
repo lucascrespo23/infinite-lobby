@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>The Infinite Lobby</title>
+    <link rel="stylesheet" href="./src/styles.css" />
+  </head>
+  <body>
+    <main id="app" aria-label="The Infinite Lobby">
+      <canvas id="world"></canvas>
+      <div id="grain" aria-hidden="true"></div>
+      <div id="vignette" aria-hidden="true"></div>
+      <div id="reticle" aria-hidden="true"></div>
+
+      <section id="intro" class="panel">
+        <p class="eyebrow">Level 0 field recorder</p>
+        <h1>The Infinite Lobby</h1>
+        <p>
+          A first-person Backrooms-inspired space that keeps making rooms as you wander.
+          No score, no timer, no clean map. Just carpet, hum, repetition, and the chance
+          that the next threshold is not where it should be.
+        </p>
+        <button id="startButton" type="button">Enter</button>
+        <dl class="controls">
+          <div><dt>Move</dt><dd>WASD</dd></div>
+          <div><dt>Look</dt><dd>Mouse</dd></div>
+          <div><dt>Sprint</dt><dd>Shift</dd></div>
+          <div><dt>Breadcrumb</dt><dd>B</dd></div>
+          <div><dt>Anomaly</dt><dd>E</dd></div>
+          <div><dt>VHS</dt><dd>L</dd></div>
+          <div><dt>Mute</dt><dd>M</dd></div>
+          <div><dt>Reset</dt><dd>R</dd></div>
+        </dl>
+      </section>
+
+      <aside id="hud" aria-live="polite">
+        <div class="hud-row">
+          <span id="levelName">Level 0</span>
+          <span id="clock">00:00:00</span>
+        </div>
+        <div class="readout">
+          <span id="coords">X 0000 / Z 0000</span>
+          <span id="hum">Hum 60 Hz</span>
+          <span id="exposure">Exposure 00%</span>
+        </div>
+        <canvas id="memoryMap" width="180" height="180" aria-label="Unreliable memory map"></canvas>
+      </aside>
+
+      <section id="logPanel" aria-label="Field log">
+        <div id="prompt"></div>
+        <div id="logLines"></div>
+      </section>
+    </main>
+
+    <script src="./vendor/three.min.js" defer></script>
+    <script src="./src/main.js" defer></script>
+  </body>
+</html>
